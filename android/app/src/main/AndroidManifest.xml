@@ -1,10 +1,10 @@
+
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Ajout -->
     <uses-permission android:name="android.permission.INTERNET"/>
 
     <application
-        android:label="belgique_ailleurs"
+        android:label="Mon App"
         android:name="${applicationName}"
         android:icon="@mipmap/launcher_icon">
 
@@ -37,13 +37,11 @@
 
     <queries>
 
-        <!-- Déjà présent -->
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
 
-        <!-- Ajout pour Google Maps -->
         <intent>
             <action android:name="android.intent.action.VIEW"/>
             <data android:scheme="geo"/>
