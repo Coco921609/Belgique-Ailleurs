@@ -1,0 +1,116 @@
+name: Capture real app screenshots
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/screenshots/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: belgique-ailleurs-screenshots
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Build the real Flutter screens
+        run: |
+          flutter pub get
+          flutter build web --base-href "/" -t tool/screenshot_harness.dart
+
+      - name: Install Chromium and Playwright
+        run: |
+          npm install --no-save playwright http-server
+          npx playwright install --with-deps chromium
+
+      - name: Capture one image per real screen
+        run: |
+          mkdir -p docs/screenshots
+          npx http-server build/web -p 4173 -c-1 > /tmp/belgique-server.log 2>&1 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID || true" EXIT
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const crypto = require('crypto');
+
+          const screens = [
+            ['language', '01-choix-langue'],
+            ['presentation', '02-presentation'],
+            ['profile', '03-creation-profil'],
+            ['welcome', '04-bienvenue'],
+            ['home', '05-accueil'],
+            ['settings', '06-parametres'],
+            ['lommel', '07-sahara-de-lommel'],
+            ['mechelse', '08-mechelse-heide'],
+            ['hallerbos', '09-bois-de-hal'],
+            ['high-fens', '10-hautes-fagnes'],
+            ['bayehon', '11-cascade-du-bayehon'],
+            ['ninglinspo', '12-vallee-du-ninglinspo'],
+            ['semois', '13-vallee-de-la-semois'],
+            ['fondry', '14-fondry-des-chiens'],
+          ];
+
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const context = await browser.newContext({
+              viewport: { width: 430, height: 932 },
+              deviceScaleFactor: 1,
+              isMobile: true,
+              hasTouch: true,
+            });
+
+            for (const [screen, filename] of screens) {
+              const page = await context.newPage();
+              await page.goto('http://127.0.0.1:4173/?screen=' + screen, {
+                waitUntil: 'networkidle',
+              });
+              await page.waitForTimeout(5000);
+              await page.screenshot({
+                path: 'docs/screenshots/' + filename + '.png',
+                fullPage: true,
+                animations: 'disabled',
+              });
+              console.log('Captured:', filename);
+              await page.close();
+            }
+
+            await browser.close();
+
+            const hashes = new Map();
+            for (const [, filename] of screens) {
+              const file = 'docs/screenshots/' + filename + '.png';
+              if (!fs.existsSync(file) || fs.statSync(file).size === 0) {
+                throw new Error('Missing or empty screenshot: ' + file);
+              }
+              const hash = crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+              if (hashes.has(hash)) {
+                throw new Error(filename + ' is identical to ' + hashes.get(hash));
+              }
+              hashes.set(hash, filename);
+            }
+            console.log('Verified ' + screens.length + ' distinct app screenshots.');
+          })().catch(error => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
+
+      - name: Commit screenshots
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "docs: refresh genuine Belgium app screenshots"
+          file_pattern: "docs/screenshots/*.png"

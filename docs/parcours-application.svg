@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1520" viewBox="0 0 1200 1520">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061720"/><stop offset="1" stop-color="#17343b"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bd8c43"/><stop offset="1" stop-color="#f4d99b"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".28"/></filter>
+</defs>
+<rect width="1200" height="1520" rx="34" fill="url(#bg)"/>
+<text x="600" y="85" text-anchor="middle" fill="#f3d28b" font-family="Arial,sans-serif" font-size="38" font-weight="bold" letter-spacing="3">BELGIQUE AILLEURS</text>
+<text x="600" y="132" text-anchor="middle" fill="#e9eff0" font-family="Arial,sans-serif" font-size="25">Le parcours de l’application</text>
+<path d="M600 190 V1375" stroke="url(#gold)" stroke-width="5" stroke-dasharray="9 13" opacity=".85"/>
+<circle cx="600" cy="242" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="251" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">01</text>
+<rect x="105" y="180" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="127" y="222" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">OUVERTURE & LANGUE</text>
+<text x="127" y="258" fill="#edf2f2" font-family="Arial" font-size="17">Écran animé et choix parmi cinq langues.</text><circle cx="600" cy="402" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="411" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">02</text>
+<rect x="695" y="340" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="717" y="382" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">PRÉSENTATION</text>
+<text x="717" y="418" fill="#edf2f2" font-family="Arial" font-size="17">Découverte du concept et des paysages belges.</text><circle cx="600" cy="562" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="571" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">03</text>
+<rect x="105" y="500" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="127" y="542" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">PROFIL VOYAGEUR</text>
+<text x="127" y="578" fill="#edf2f2" font-family="Arial" font-size="17">Prénom, genre et sélection d’un avatar.</text><circle cx="600" cy="722" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="731" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">04</text>
+<rect x="695" y="660" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="717" y="702" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">BIENVENUE</text>
+<text x="717" y="738" fill="#edf2f2" font-family="Arial" font-size="17">Fin de la configuration et accès à l’exploration.</text><circle cx="600" cy="882" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="891" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">05</text>
+<rect x="105" y="820" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="127" y="862" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">ACCUEIL & CARTE</text>
+<text x="127" y="898" fill="#edf2f2" font-family="Arial" font-size="17">Carte interactive et sélection des destinations.</text><circle cx="600" cy="1042" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="1051" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">06</text>
+<rect x="695" y="980" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="717" y="1022" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">FICHES DES LIEUX</text>
+<text x="717" y="1058" fill="#edf2f2" font-family="Arial" font-size="17">Photos, informations, conseils, défis et itinéraires.</text><circle cx="600" cy="1202" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="1211" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">07</text>
+<rect x="105" y="1140" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="127" y="1182" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">FAVORIS & PASSEPORT</text>
+<text x="127" y="1218" fill="#edf2f2" font-family="Arial" font-size="17">Lieux enregistrés, tampons de visite et badges.</text><circle cx="600" cy="1362" r="31" fill="#d9b36b" stroke="#fff0c9" stroke-width="3"/><text x="600" y="1371" text-anchor="middle" fill="#10232a" font-family="Arial" font-size="23" font-weight="bold">08</text>
+<rect x="695" y="1300" width="400" height="128" rx="22" fill="#102832" stroke="#c89d55" stroke-width="2" filter="url(#shadow)"/>
+<text x="717" y="1342" fill="#f2d18a" font-family="Arial" font-size="22" font-weight="bold">PARAMÈTRES</text>
+<text x="717" y="1378" fill="#edf2f2" font-family="Arial" font-size="17">Préférences personnelles et choix de la langue.</text><text x="600" y="1480" text-anchor="middle" fill="#cbd8da" font-family="Arial" font-size="17">Parcours établi à partir des fonctionnalités présentes dans le code Flutter.</text></svg>
