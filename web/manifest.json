@@ -1,35 +1,39 @@
+```json
 {
-    "name": "Belgique Ailleurs",
-    "short_name": "Belgique Ailleurs",
-    "start_url": ".",
-    "display": "standalone",
-    "background_color": "#161616",
-    "theme_color": "#D4AF37",
-    "description": "Découvrez les endroits naturels de Belgique qui ressemblent à des destinations étrangères. Explorez les déserts, lacs, montagnes, cascades, plages, forêts et paysages insolites.",
-    "orientation": "portrait-primary",
-    "prefer_related_applications": false,
-    "icons": [
-        {
-            "src": "icons/Icon-192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "icons/Icon-512.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        },
-        {
-            "src": "icons/Icon-maskable-192.png",
-            "sizes": "192x192",
-            "type": "image/png",
-            "purpose": "maskable"
-        },
-        {
-            "src": "icons/Icon-maskable-512.png",
-            "sizes": "512x512",
-            "type": "image/png",
-            "purpose": "maskable"
-        }
-    ]
+  "id": "/Belgique-Ailleurs/",
+  "name": "Belgique Ailleurs",
+  "short_name": "Belgique Ailleurs",
+  "start_url": "./",
+  "scope": "/Belgique-Ailleurs/",
+  "display": "standalone",
+  "background_color": "#161616",
+  "theme_color": "#D4AF37",
+  "description": "Découvrez Belgique Ailleurs : explorez les paysages naturels étonnants de Belgique qui évoquent des destinations étrangères. Dunes, lacs, forêts, cascades, vallées et lieux insolites vous attendent.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
+```
