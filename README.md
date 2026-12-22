@@ -17,7 +17,7 @@
 
 ---
 
-## ✦ L’esprit Belgique Ailleurs
+## ✦ L’esprit de l’application
 
 **Belgique Ailleurs** est une application Flutter dédiée aux paysages naturels belges qui évoquent parfois des destinations lointaines. Elle propose une exploration de lieux étonnants à travers une carte interactive, des photographies et des pages de découverte.
 
