@@ -1,5 +1,3 @@
-# 🇧🇪 Belgique Ailleurs
-
 <p align="center">
   <strong>DÉCOUVREZ LA BELGIQUE AUTREMENT, UN PAYSAGE À LA FOIS.</strong><br>
   Des dunes aux landes, des forêts aux cascades, voyagez vers des paysages étonnants sans quitter la Belgique.
