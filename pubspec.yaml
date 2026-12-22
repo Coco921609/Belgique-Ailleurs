@@ -1,0 +1,87 @@
+name: belgique_ailleurs
+description: "Découvrez les endroits naturels de Belgique qui ressemblent à des destinations étrangères. Explorez les déserts, lacs, montagnes, cascades, plages, forêts et paysages insolites."
+publish_to: 'none'
+
+version: 16.0.7+58
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo.png"
+  web:
+    generate: true
+    image_path: "assets/logo.png"
+    background_color: "#161616"
+    theme_color: "#D4AF37"
+  windows:
+    generate: true
+    image_path: "assets/logo.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/fond.jpg
+    - assets/carte_belgique.png
+    - assets/1.jpg
+    - assets/2.webp
+    - assets/3.jpg
+    - assets/4.jpg
+    - assets/5.webp
+    - assets/6.webp
+    - assets/7.jpg
+    - assets/8.webp
+    - assets/9.webp
+    - assets/10.webp
+    - assets/11.jpg
+    - assets/12.jpg
+    - assets/14.jpg
+    - assets/15.jpg
+    - assets/16.jpg
+    - assets/17.jpg
+    - assets/18.webp
+    - assets/19.webp
+    - assets/20.jpg
+    - assets/21.jpg
+    - assets/22.jpg
+    - assets/23.jpg
+    - assets/24.jpg
+    - assets/25.jpg
+    - assets/26.webp
+    - assets/27.webp
+    - assets/28.webp
+    - assets/29.webp
+    - assets/30.webp
+    - assets/31.webp
+    - assets/32.jpeg
+    - assets/33.webp
+    - assets/34.webp
+    - assets/35.jpg
+    - assets/36.jpg
+    - assets/37.webp
+    - assets/38.jpg
+    - assets/39.jpg
+    - assets/40.jpg
+    - assets/41.jpg
