@@ -1,12 +1,12 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'ouverture.dart';
 
 void main() async {
-  // Nécessaire avant d'appeler des services natifs (comme l'orientation)
+  // NÃ©cessaire avant d'appeler des services natifs (comme l'orientation)
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Force l'application à rester en mode portrait uniquement
+  // Force l'application Ã  rester en mode portrait uniquement
   await SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
@@ -26,7 +26,7 @@ class MonApplication extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      // Page de démarrage importée depuis ouverture.dart
+      // Page de dÃ©marrage importÃ©e depuis ouverture.dart
       home: const Ouverture(),
     );
   }
